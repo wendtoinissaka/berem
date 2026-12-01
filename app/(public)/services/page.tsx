@@ -27,10 +27,10 @@ const services = [
   {
     number: "01",
     reference: "CONSTRUCTION",
-    title: "Construire avec méthode. Bâtir pour durer.",
+    title: "Des bâtiments conçus pour durer",
     name: "Construction",
     description:
-      "Chaque projet de construction commence par une bonne compréhension des besoins. BEREM vous accompagne de la préparation à la réalisation, en tenant compte des contraintes techniques et des objectifs définis.",
+      "BEREM Ingénierie réalise vos projets de construction résidentielle, commerciale et professionnelle, du gros œuvre aux finitions. Nous veillons à la qualité des matériaux, au respect des exigences techniques et à la bonne exécution des travaux. Nos interventions : construction de villas et de bâtiments professionnels, gros œuvre, second œuvre et travaux de finition.",
     details: [
       "Étude des besoins",
       "Préparation du projet",
@@ -41,15 +41,16 @@ const services = [
   },
   {
     number: "02",
-    reference: "TRAVAUX DE BÂTIMENT",
+    reference: "ETUDES TECHNIQUES",
     title: "De la conception à la qualité d'exécution.",
-    name: "Travaux de bâtiment",
+    name: "Études techniques",
     description:
-      "Nous intervenons dans la réalisation et l'accompagnement des travaux de bâtiment. Notre approche repose sur une organisation rigoureuse, une coordination des interventions et une attention particulière à l'exécution.",
+      "Des bases solides pour chaque projet BEREM Ingénierie réalise les études nécessaires à la conception et à la préparation de vos projets de construction. Nous analysons les contraintes techniques et proposons des solutions adaptées aux caractéristiques de chaque ouvrage.",
     details: [
-      "Organisation des travaux",
-      "Coordination des interventions",
-      "Contrôle de l'exécution",
+      "Études de faisabilité",
+      "Dimensionnement des structures",
+      "Élaboration de plans techniques",
+      "Estimation des besoins en matériaux",
     ],
     icon: Construction,
     accent: "02 / 04",
@@ -60,22 +61,23 @@ const services = [
     title: "Donner une nouvelle perspective à l'existant.",
     name: "Rénovation et réhabilitation",
     description:
-      "Un bâtiment existant peut nécessiter une transformation, une remise en état ou une adaptation. BEREM accompagne ces interventions en fonction de l'état des ouvrages et des besoins identifiés.",
+      "UBEREM Ingénierie accompagne la rénovation, la réhabilitation et la modernisation des bâtiments existants. Nous proposons des solutions adaptées pour améliorer leur confort, leur fonctionnalité, leur sécurité et leur durabilité.",
     details: [
-      "Évaluation des besoins",
-      "Planification des interventions",
-      "Suivi des travaux",
+      "Diagnostic de l'existant",
+      "Rénovation intérieure et extérieure",
+      "Réhabilitation des structures",
+      "Travaux de modernisation",
     ],
     icon: DraftingCompass,
     accent: "03 / 04",
   },
   {
     number: "04",
-    reference: "GESTION & COORDINATION",
-    title: "Garder la maîtrise de chaque étape.",
-    name: "Suivi de projets",
+    reference: "SUIVI ET CONTRÔLE DE CHANTIER",
+    title: "Gardez la maîtrise de votre projet.",
+    name: "Suivi et contrôle de chantier",
     description:
-      "La réussite d'un projet repose aussi sur la qualité de son organisation. Nous accompagnons le suivi des différentes étapes pour faciliter la coordination et assurer une meilleure visibilité sur l'avancement.",
+      "BEREM Ingénierie assure la supervision et le contrôle de vos travaux afin de garantir leur qualité, leur conformité aux exigences techniques et leur bon déroulement. <b/> Grâce à des visites régulières, des comptes rendus documentés et à notre solution digitale MZAKA, vous pouvez suivre à distance l'avancement de votre chantier, consulter les photographies, les vidéos et les différentes étapes des travaux, où que vous soyez.",
     details: [
       "Suivi de l'avancement",
       "Coordination des étapes",
@@ -91,19 +93,19 @@ const commitments = [
     icon: Ruler,
     title: "Approche technique",
     description:
-      "Des interventions pensées en fonction des exigences et des contraintes de chaque projet.",
+      "Des solutions adaptées aux caractéristiques de chaque projet, aux contraintes du terrain et aux exigences techniques.",
   },
   {
     icon: ShieldCheck,
     title: "Exigence de qualité",
     description:
-      "Une attention portée à l'organisation, à l'exécution et au suivi des travaux.",
+      "Un contrôle rigoureux des matériaux et des travaux pour garantir la fiabilité et la durabilité des ouvrages.",
   },
   {
     icon: HardHat,
     title: "Accompagnement",
     description:
-      "Un interlocuteur pour vous accompagner dans les différentes étapes de votre projet.",
+      "Un interlocuteur dédié, des échanges réguliers et un suivi transparent à chaque étape de votre projet.",
   },
 ];
 
@@ -174,9 +176,7 @@ export default function ServicesPage() {
         </h1>
 
         <p className="mt-6 max-w-xl text-sm leading-7 text-white/60 sm:text-base sm:leading-8">
-          De la construction à la réhabilitation, BEREM vous accompagne
-          dans vos projets de bâtiment avec une approche fondée sur
-          l'organisation, la technique et le suivi.
+          BEREM Ingénierie vous accompagne dans vos projets de construction, d'études techniques, de rénovation et de suivi de chantier au Burkina Faso. Nous mettons notre expertise au service de la qualité, de la durabilité et de la réussite de vos projets.
         </p>
       </div>
 
